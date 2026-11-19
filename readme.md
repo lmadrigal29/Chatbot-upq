@@ -12,3 +12,26 @@ Sistema de recuperación y clasificación de texto que responde preguntas frecue
 | _Isaac López Madrigal_ | _124049777_ |
 | _Javier Gutiérrez Rico_ | _124049764_ |
 | _José Abel Pozas Rangel_ | _124049923_ |
+
+---
+
+## Estructura del proyecto (Hasta ahora)
+
+```
+.
+├── requirements.txt               # Dependencias para replicar el entorno
+├── README.md
+├── data/
+│   ├── corpus_upq.csv             # Conjunto de datos
+│   └── fuera_de_dominio.csv       # Preguntas ajenas
+└── notebooks/
+    └── entrenamiento.ipynb        # Generador de modelos y metricas del chatbot
+```
+
+---
+
+## Requisitos
+
+- Python 3.10 o superior
+- git y pip
+- Instalar las dependencias listadas
